@@ -2,7 +2,7 @@
 //   node scripts/fetch.mjs        (no dependencies; Node 18+)
 //
 // Data (required): contiguous US annual (January-December) and monthly (12 files), and the 50 states' annual
-// totals, as the CSV the Climate at a Glance "data.csv" endpoint returns (NOAA nClimDiv, degrees Fahrenheit). Files are
+// averages, as the CSV the Climate at a Glance "data.csv" endpoint returns (NOAA nClimDiv, degrees Fahrenheit). Files are
 // stored exactly as returned. The terms page (the NCEI nClimDiv metadata record) is archived for provenance and may fail;
 // the archived copy is then kept.
 import { writeFileSync, readFileSync, existsSync, mkdirSync } from "node:fs";
