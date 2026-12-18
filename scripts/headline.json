@@ -1,0 +1,11 @@
+{
+  "warmestYear": 2024,
+  "warmestF": 55.5,
+  "warmestAnomalyF": 3.5,
+  "latestYear": 2025,
+  "latestRank": 4,
+  "mostWarmingState": "Rhode Island",
+  "mostWarmingF": 3.6,
+  "leastWarmingState": "Alabama",
+  "leastWarmingF": 0.5
+}

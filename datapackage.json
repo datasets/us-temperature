@@ -1,0 +1,287 @@
+{
+  "name": "us-temperature",
+  "title": "US Average Temperature by State and Year since 1895",
+  "description": "The average temperature of the contiguous United States and each of the 50 states, every year since 1895 (Alaska from 1925, Hawaii from 1991), with the national figure for every month. 2024 was the warmest year on record, at 55.5°F, 3.5°F above the 20th-century average; 2025 was the fourth warmest. The Northeast has warmed most since the early 1900s (Rhode Island by 3.6°F) and the Southeast least (Alabama by 0.5°F). From NOAA, updated monthly.",
+  "status": "monitored",
+  "version": "2026.12.0",
+  "keywords": [
+    "US temperature",
+    "temperature by state",
+    "climate change",
+    "global warming",
+    "warmest year",
+    "NOAA",
+    "nClimDiv",
+    "Climate at a Glance",
+    "annual temperature",
+    "monthly temperature",
+    "state climate"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: work of the US federal government (17 U.S.C. 105). NOAA NCEI: no use restriction is stated for NClimDiv; \"In most cases, electronic downloads of the data are free\"; NOAA asks for the dataset to be cited, gives no warranty and leaves users responsible for judging usability.",
+      "path": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00005"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NOAA NCEI, Climate at a Glance: Contiguous U.S. and statewide average temperature time series (NOAA Monthly U.S. Climate Divisional Database, nClimDiv)",
+      "path": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series"
+    },
+    {
+      "title": "NOAA NCEI, NOAA Monthly U.S. Climate Divisional Database (NClimDiv), doi:10.7289/V5M32STR",
+      "path": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00005"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "resources": [
+    {
+      "name": "us-annual",
+      "path": "data/us-annual.csv",
+      "title": "Contiguous US average temperature, one row per year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "temp_f",
+            "type": "number",
+            "description": "Average temperature over the contiguous US for the year, degrees Fahrenheit."
+          },
+          {
+            "name": "temp_c",
+            "type": "number",
+            "description": "The same, degrees Celsius (converted from Fahrenheit)."
+          },
+          {
+            "name": "anomaly_f",
+            "type": "number",
+            "description": "Difference from the 1901-2000 average (52.0°F), degrees Fahrenheit."
+          }
+        ]
+      }
+    },
+    {
+      "name": "us-monthly",
+      "path": "data/us-monthly.csv",
+      "title": "Contiguous US average temperature, one row per month",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "yearmonth",
+            "description": "Month (YYYY-MM)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "month",
+            "type": "integer",
+            "description": "Month number (1-12)."
+          },
+          {
+            "name": "temp_f",
+            "type": "number",
+            "description": "Average temperature over the contiguous US for the month, degrees Fahrenheit."
+          },
+          {
+            "name": "temp_c",
+            "type": "number",
+            "description": "The same, degrees Celsius (converted from Fahrenheit)."
+          }
+        ]
+      }
+    },
+    {
+      "name": "states-annual",
+      "path": "data/states-annual.csv",
+      "title": "Average temperature of each state, one row per state and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "usps",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State name."
+          },
+          {
+            "name": "usps",
+            "type": "string",
+            "description": "Two-letter postal code."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "temp_f",
+            "type": "number",
+            "description": "Statewide average temperature for the year, degrees Fahrenheit."
+          },
+          {
+            "name": "temp_c",
+            "type": "number",
+            "description": "The same, degrees Celsius (converted from Fahrenheit)."
+          }
+        ]
+      }
+    },
+    {
+      "name": "states-average",
+      "path": "data/states-average.csv",
+      "title": "Each state's normal temperature (1991-2020) and its warming since 1901-1930",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "usps"
+        ],
+        "fields": [
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State name."
+          },
+          {
+            "name": "usps",
+            "type": "string",
+            "description": "Two-letter postal code."
+          },
+          {
+            "name": "first_year",
+            "type": "year",
+            "description": "First year of the state's series (1895; Alaska 1925; Hawaii 1991)."
+          },
+          {
+            "name": "average_1991_2020_f",
+            "type": "number",
+            "description": "Average annual temperature over 1991-2020, the current climate normal, degrees Fahrenheit."
+          },
+          {
+            "name": "change_since_1901_1930_f",
+            "type": "number",
+            "description": "Average temperature of the latest 30 complete years minus the 1901-1930 average, degrees Fahrenheit; blank for Alaska and Hawaii, whose series start later."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "us-annual",
+      "title": "2024 was the warmest year in 131 years of US records, 3.5°F above the 20th-century average",
+      "description": "Average temperature of the contiguous US each year, 1895-2025, as the difference from the 1901-2000 average (52.0°F), degrees Fahrenheit.",
+      "resources": [
+        "us-annual"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.anomaly_f)",
+            "as": "a"
+          },
+          {
+            "calculate": "toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "datum.a >= 0 ? 'Warmer than average' : 'Cooler than average'",
+            "as": "side"
+          }
+        ],
+        "mark": {
+          "type": "bar"
+        },
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                1894,
+                2026
+              ]
+            },
+            "axis": {
+              "title": null,
+              "format": "d",
+              "tickCount": 10
+            }
+          },
+          "y": {
+            "field": "a",
+            "type": "quantitative",
+            "axis": {
+              "title": "Difference from 1901-2000 average (°F)"
+            }
+          },
+          "color": {
+            "field": "side",
+            "type": "nominal",
+            "title": null,
+            "scale": {
+              "domain": [
+                "Warmer than average",
+                "Cooler than average"
+              ],
+              "range": [
+                "#c2410c",
+                "#1d4ed8"
+              ]
+            },
+            "legend": null
+          },
+          "tooltip": [
+            {
+              "field": "yr",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Year"
+            },
+            {
+              "field": "temp_f",
+              "type": "quantitative",
+              "title": "Average (°F)"
+            },
+            {
+              "field": "a",
+              "type": "quantitative",
+              "format": "+.1f",
+              "title": "Difference (°F)"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

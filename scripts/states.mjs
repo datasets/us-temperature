@@ -1,0 +1,13 @@
+// NOAA Climate at a Glance statewide ids (alphabetical over the 48 contiguous states, then 50 = Alaska, 51 = Hawaii) with USPS codes.
+export const STATES = [
+  [1, "AL", "Alabama"], [2, "AZ", "Arizona"], [3, "AR", "Arkansas"], [4, "CA", "California"], [5, "CO", "Colorado"],
+  [6, "CT", "Connecticut"], [7, "DE", "Delaware"], [8, "FL", "Florida"], [9, "GA", "Georgia"], [10, "ID", "Idaho"],
+  [11, "IL", "Illinois"], [12, "IN", "Indiana"], [13, "IA", "Iowa"], [14, "KS", "Kansas"], [15, "KY", "Kentucky"],
+  [16, "LA", "Louisiana"], [17, "ME", "Maine"], [18, "MD", "Maryland"], [19, "MA", "Massachusetts"], [20, "MI", "Michigan"],
+  [21, "MN", "Minnesota"], [22, "MS", "Mississippi"], [23, "MO", "Missouri"], [24, "MT", "Montana"], [25, "NE", "Nebraska"],
+  [26, "NV", "Nevada"], [27, "NH", "New Hampshire"], [28, "NJ", "New Jersey"], [29, "NM", "New Mexico"], [30, "NY", "New York"],
+  [31, "NC", "North Carolina"], [32, "ND", "North Dakota"], [33, "OH", "Ohio"], [34, "OK", "Oklahoma"], [35, "OR", "Oregon"],
+  [36, "PA", "Pennsylvania"], [37, "RI", "Rhode Island"], [38, "SC", "South Carolina"], [39, "SD", "South Dakota"], [40, "TN", "Tennessee"],
+  [41, "TX", "Texas"], [42, "UT", "Utah"], [43, "VT", "Vermont"], [44, "VA", "Virginia"], [45, "WA", "Washington"],
+  [46, "WV", "West Virginia"], [47, "WI", "Wisconsin"], [48, "WY", "Wyoming"], [50, "AK", "Alaska"], [51, "HI", "Hawaii"],
+];

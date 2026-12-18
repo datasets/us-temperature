@@ -1,0 +1,514 @@
+[
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/ann/12/1895-2026/data.csv",
+    "file": "national-annual.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1802,
+    "sha256": "7eca02c3b50698debd912f7c08ddb7ad78323e69dfab41915b3e8cc91d7dd847",
+    "note": "Contiguous U.S. January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/1/1895-2026/data.csv",
+    "file": "national-month-01.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1795,
+    "sha256": "3b59d3ed1583e8d61a4d3b6be91a27e61485eb91e867803975b1ce67312c2d63",
+    "note": "Contiguous U.S. January Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/2/1895-2026/data.csv",
+    "file": "national-month-02.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1800,
+    "sha256": "1df69b2c78247553fe8b3867f70f8befec7bf93b22f4f8a94765b1a7d81d3f9b",
+    "note": "Contiguous U.S. February Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/3/1895-2026/data.csv",
+    "file": "national-month-03.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1796,
+    "sha256": "73b9fcaaefca3e4f766956d3951c6ca728a46ddb236f830f0732a749de08407c",
+    "note": "Contiguous U.S. March Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/4/1895-2026/data.csv",
+    "file": "national-month-04.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1795,
+    "sha256": "e1b375849ca1de547fe77ecec88b43ab0cb23c2f67d4d501335081231d78d1c0",
+    "note": "Contiguous U.S. April Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/5/1895-2026/data.csv",
+    "file": "national-month-05.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1790,
+    "sha256": "872c3cd4a793ada00c691f50eb5bab22e53e58070468dac6c95067f4cbe772f1",
+    "note": "Contiguous U.S. May Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/6/1895-2026/data.csv",
+    "file": "national-month-06.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1794,
+    "sha256": "87a0293ebf69e045d5ca40487982830ceaacb5ee599ac8410cb8599b04942aa7",
+    "note": "Contiguous U.S. June Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/7/1895-2026/data.csv",
+    "file": "national-month-07.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1798,
+    "sha256": "4ff81e40051ef66a7bbe2ee1d2db4d77f4f312f0e83d95276d5daa7361bddbc1",
+    "note": "Contiguous U.S. July Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/8/1895-2026/data.csv",
+    "file": "national-month-08.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1792,
+    "sha256": "f17e679c027e3e8d92c276dbb25df9898b800824dbcad8d7ada3dd5f2ac78006",
+    "note": "Contiguous U.S. August Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/9/1895-2026/data.csv",
+    "file": "national-month-09.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1808,
+    "sha256": "d220a093e9b78547f12e4db42ef7dba18fba31e7d415cff0308b3916e84814fc",
+    "note": "Contiguous U.S. September Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/10/1895-2026/data.csv",
+    "file": "national-month-10.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1796,
+    "sha256": "5362f2da2253aa2b6e7a87e32ef44a181c0baf1b2f439073862cb3e17c7e92a9",
+    "note": "Contiguous U.S. October Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/11/1895-2026/data.csv",
+    "file": "national-month-11.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1795,
+    "sha256": "db316eb4a1279d4b1eca6430179db9c80f4f519f6fdd2c009803dab72615b165",
+    "note": "Contiguous U.S. November Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/12/1895-2026/data.csv",
+    "file": "national-month-12.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1784,
+    "sha256": "96fd0a710daae3054258bcb38ec0b275389fc5add8308d9dfa5c6f7cfc5052dd",
+    "note": "Contiguous U.S. December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/1/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-AL.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1634,
+    "sha256": "8fb7d910c2a002a02f16a6dab6a53abc915e8cc154292a08bf596dda7ea7257e",
+    "note": "Alabama January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/2/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-AZ.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1648,
+    "sha256": "6303ca7d8580089b90b65c83ef901600c7d035aeb7708128efda14abc241b836",
+    "note": "Arizona January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/3/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-AR.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1635,
+    "sha256": "71569f1fbbaebdf1d9352f95909dec61a15339b8c8b5fa89d8c6035a19617cdd",
+    "note": "Arkansas January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/4/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-CA.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1659,
+    "sha256": "58fd103b3891d6c3985f9b778ca1f29a8c53223f128d3e35103b6db6a50141e0",
+    "note": "California January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/5/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-CO.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1657,
+    "sha256": "a09865dba061a502eb7f83f4d57b9f6322cd210b9d363446a412aee75faa4fc0",
+    "note": "Colorado January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/6/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-CT.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1654,
+    "sha256": "095ee23834a69428dc48aef989929f1ee9b0cd88e64c57aff8dd8e3d33a0ce1a",
+    "note": "Connecticut January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/7/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-DE.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1641,
+    "sha256": "d94a1331a772bd1e63d071a5982b8214069e58a72c2fcf0001fba9f9a7704937",
+    "note": "Delaware January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/8/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-FL.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1640,
+    "sha256": "b584ed661cb221a50098112a1e6e3e8c78297e651b432922b85c539fc4d3796e",
+    "note": "Florida January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/9/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-GA.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1644,
+    "sha256": "724eaed95dda0a3e1d25e5faf23b02206c2f0c3006f77e415a58e12be03915da",
+    "note": "Georgia January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/10/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-ID.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1646,
+    "sha256": "57ee46b9cbf965dfaf91ababcf4ca46a5ae6e6f90a275d5d4b70cf539922b742",
+    "note": "Idaho January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/11/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-IL.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1649,
+    "sha256": "80fc050d11cea5228d1374c5a041ddbac41c6e5c0a565e1e27f5d3e44f9cb1b8",
+    "note": "Illinois January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/12/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-IN.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1634,
+    "sha256": "783a41ac09bdf319b9868b9a0fefe477b0f366c0dbb657a300dc3484e2e076b1",
+    "note": "Indiana January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/13/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-IA.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1641,
+    "sha256": "a9009746f9da0d27ad77115a073c690fa0e961fdb59e61bf3d85068058f0d579",
+    "note": "Iowa January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/14/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-KS.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1635,
+    "sha256": "cb304b7b5263cb96e59d29f01caebc14622e0eee2fbf1eb1690173e0b81a19db",
+    "note": "Kansas January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/15/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-KY.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1639,
+    "sha256": "f0db52ebe07a13317489b59374ee03f7b3a2163f75769918e9177535d57e02b7",
+    "note": "Kentucky January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/16/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-LA.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1660,
+    "sha256": "14d827b612556a878187569cdfd1953cc7e9f518b1d734a4521d368c07219bfc",
+    "note": "Louisiana January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/17/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-ME.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1644,
+    "sha256": "d8058aa50e647127291c6d4c83542934fc7cda6517f4267bdc22ff3da1c1fdac",
+    "note": "Maine January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/18/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-MD.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1645,
+    "sha256": "9f6932af4c442d6ea19ae917fa658af0cb3d2be5d881954a835bafaef25780d2",
+    "note": "Maryland January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/19/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-MA.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1650,
+    "sha256": "336083867d14a3d665ab044b2653397c9452c63976b02d981e8828d5198cfc67",
+    "note": "Massachusetts January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/20/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-MI.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1639,
+    "sha256": "12e48e3864d101242f90e7a63621f5a83b2d70b65962a8656a10d844fa1c7608",
+    "note": "Michigan January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/21/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-MN.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1648,
+    "sha256": "a85655eafc71d9aae26fe0bdce6e051629e26a00283cb893840bf6d4d4b6f6b5",
+    "note": "Minnesota January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/22/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-MS.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1648,
+    "sha256": "39c8719d97a7f28eefa6a311f68913f41bba7f5da637e48c50de6ee1bd1ed3b8",
+    "note": "Mississippi January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/23/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-MO.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1633,
+    "sha256": "4fa2322248708b1257ae084484d78a294f070f26d4bf8dddca97d2817a535077",
+    "note": "Missouri January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/24/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-MT.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1646,
+    "sha256": "ea6185c596fadbfefa14a96b5183b884fb9e5df81b51803870a4b4aeaffab523",
+    "note": "Montana January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/25/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-NE.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1629,
+    "sha256": "00f7b231412f067cb67caccc46b585a7ef2e6bb94591a6e43affc1debceba003",
+    "note": "Nebraska January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/26/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-NV.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1647,
+    "sha256": "e864d0149db771fcea369248b7afee9552c2ee19e5c3cac54ca15c2a05b3b457",
+    "note": "Nevada January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/27/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-NH.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1636,
+    "sha256": "f2680a936a8a4189d873e7389e2abdbaac8d7eb708504cc2ac7ad68465a0e9fe",
+    "note": "New Hampshire January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/28/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-NJ.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1653,
+    "sha256": "edccb06c3530e905af37603399d30a256a017e3297f8d4caa5f9d44c3b508d06",
+    "note": "New Jersey January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/29/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-NM.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1645,
+    "sha256": "4d46ff19b49d25431ae55f5a1f245f5a9ede1679149072fa049024edde0b4e74",
+    "note": "New Mexico January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/30/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-NY.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1655,
+    "sha256": "0375a2c4a1014be7d42bbb1a1211853d8448f027038d8c843bd59182fa675f4d",
+    "note": "New York January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/31/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-NC.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1649,
+    "sha256": "d638fcc66c3f652812feb0d9cbdd72afc3be1db0b38d1ac859683400aaff24fc",
+    "note": "North Carolina January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/32/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-ND.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1653,
+    "sha256": "10a3b1dc157c0aa36036159c240403c5f8d7f240387b1ed27d9258c995d43a3d",
+    "note": "North Dakota January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/33/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-OH.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1647,
+    "sha256": "552ee6ec9890f4dedfa3effef5bf284057b97a72789e2178aa00894da4adac65",
+    "note": "Ohio January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/34/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-OK.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1643,
+    "sha256": "63b9d054b1908ed563e95197644ff9b203b9fbb53d4b8889ec5ed8cb96aaba67",
+    "note": "Oklahoma January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/35/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-OR.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1633,
+    "sha256": "d2ad38ff880d9a8264febe4b4fcd8cc3de60e8392e20a836845641f474031b9f",
+    "note": "Oregon January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/36/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-PA.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1649,
+    "sha256": "7e98d9443072551c07d3095c61dd2c7fabca71b93ad206e5e11a795745d4e47f",
+    "note": "Pennsylvania January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/37/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-RI.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1637,
+    "sha256": "0b4a6bcfb6ac65478deb235f59cfe50226a592e6dfffa0c43925dfb38b7bc967",
+    "note": "Rhode Island January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/38/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-SC.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1659,
+    "sha256": "f3a4772f59edd4bff05c7cd3774ffb3ad83375636b820c97ff868022691222d0",
+    "note": "South Carolina January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/39/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-SD.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1643,
+    "sha256": "27128021d1e1aa63e002c14b4a89d1a8e02235829d14b4eb56d47dfe45a56885",
+    "note": "South Dakota January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/40/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-TN.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1648,
+    "sha256": "04c934702d67e94f5dd822b360b3989d1c70c62eb7a07e28988e25f325900fc4",
+    "note": "Tennessee January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/41/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-TX.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1638,
+    "sha256": "50a79b0a3577adb3b7f0561944a75fd40e3b7672551b6ceae77e6edfb8a5ca9d",
+    "note": "Texas January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/42/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-UT.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1647,
+    "sha256": "773abbcc8b4df3012435b28d81d32ff51bd4a941b43a40fc197f1682b1eb6085",
+    "note": "Utah January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/43/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-VT.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1652,
+    "sha256": "a8ef36d39d5e6b3421068cd2b5accb69eeeae0aa87624a1e4bcf3e65b8d18341",
+    "note": "Vermont January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/44/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-VA.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1635,
+    "sha256": "66dee9782ea8d5dbc8446433481fb0daf18f49dc30ffbf3309ca7d6ed96cf282",
+    "note": "Virginia January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/45/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-WA.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1655,
+    "sha256": "4d6ce296b2781e23b3d83e0a5918493a8049dcf0380ee85d63b374b0d3523113",
+    "note": "Washington January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/46/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-WV.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1652,
+    "sha256": "a992a3df78e5965c0faf5a0865ee6731d126f0651f2f62da07636ca7411a3507",
+    "note": "West Virginia January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/47/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-WI.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1648,
+    "sha256": "fbccca8956087306d89c88a32301b7d4af3aae5529e14422dfc2735e6accc3b3",
+    "note": "Wisconsin January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/48/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-WY.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1634,
+    "sha256": "eebb4bd15bcbfe5b4dfac54940d38fa27d447da53df91314084f80ff2808f97f",
+    "note": "Wyoming January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/50/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-AK.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 1289,
+    "sha256": "2f56032d8b51a96490775e114fba6b1c2f4b8fad143f9b410f101acd473b9fb4",
+    "note": "Alaska January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/51/tavg/ann/12/1895-2026/data.csv",
+    "file": "state-HI.csv",
+    "retrieved": "2026-12-18",
+    "bytes": 507,
+    "sha256": "99d7f668778ca4f080e12a7b7bd4b350d4ee8d84cee0494cc66e6a97e6ecb4e9",
+    "note": "Hawaii January-December Average Temperature"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00005",
+    "file": "ncei-nclimdiv-metadata.html",
+    "retrieved": "2026-12-18",
+    "bytes": 38550,
+    "sha256": "b975ef175d397b1393066f99974280ec6e2934d727c84bd2eb1c12dcdcabe80c",
+    "note": "script blocks emptied"
+  }
+]
