@@ -5,7 +5,7 @@
 - **The ten warmest years are all from this century**: 2024, 2012, 2016, 2025, 2017, 2021, 2015, 2020, 2023 and 2006.
 - **The last 30 years were 2.1°F warmer than the first 30**, 53.6°F against 51.5°F.
 - **The Northeast has warmed most, the Southeast least.** Comparing the last 30 years with 1901-1930, Rhode Island, New Jersey, Maine, Connecticut and Massachusetts warmed by 3.2°F to 3.6°F; Alabama by 0.5°F and Mississippi by 0.7°F.
-- **2024 set a record in 14 states.**
+- **2024 set a record in 14 states** and tied the record in Maryland.
 
 ## Data
 
