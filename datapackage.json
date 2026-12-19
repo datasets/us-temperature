@@ -1,7 +1,7 @@
 {
   "name": "us-temperature",
   "title": "US Average Temperature by State and Year since 1895",
-  "description": "The average temperature of the contiguous United States and each of the 50 states, every year since 1895 (Alaska from 1925, Hawaii from 1991), with the national figure for every month. 2024 was the warmest year on record, at 55.5°F, 3.5°F above the 20th-century average; 2025 was the fourth warmest. The Northeast has warmed most since the early 1900s (Rhode Island by 3.6°F) and the Southeast least (Alabama by 0.5°F). From NOAA, updated monthly.",
+  "description": "2024 was the warmest year on record in the contiguous United States, at 55.5°F, 3.5°F above the 20th-century average; 2025 was the fourth warmest. The Northeast has warmed most since the early 1900s (Rhode Island by 3.6°F) and the Southeast least (Alabama by 0.5°F). The average temperature of the contiguous US and each of the 50 states, every year since 1895 (Alaska from 1925, Hawaii from 1991), with the national figure for every month, from NOAA. Updated monthly.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
